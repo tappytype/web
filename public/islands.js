@@ -79,6 +79,28 @@
     })
   }
 
+  function setupGalleryJump() {
+    var link = document.querySelector('.gallery-jump')
+    var gallery = document.getElementById('howto')
+    if (!link || !gallery) return
+
+    var scheduled = false
+    function update() {
+      scheduled = false
+      link.hidden = gallery.getBoundingClientRect().top < window.innerHeight * 0.35
+    }
+    function schedule() {
+      if (scheduled) return
+      scheduled = true
+      requestAnimationFrame(update)
+    }
+
+    window.addEventListener('scroll', schedule, { passive: true })
+    window.addEventListener('resize', schedule)
+    window.addEventListener('hashchange', schedule)
+    update()
+  }
+
   // ── LearnWrite 캐러셀: 자동재생 + 도트 + 호버 정지 (LearnWrite 이식) ──
   function setupCarousel() {
     var carousel = document.querySelector('.learn-carousel')
@@ -277,6 +299,7 @@
     var fns = [
       setupReveal,
       setupTester,
+      setupGalleryJump,
       setupCarousel,
       setupYouTube,
       setupInstagram,

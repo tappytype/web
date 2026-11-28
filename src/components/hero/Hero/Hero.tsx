@@ -10,14 +10,17 @@ export default function Hero() {
       <div className="hero-copy">
         <p className="brand-intro">{t('brand_intro')}</p>
         <span className="eyebrow">✦ {t('badge')}</span>
-        <h1>
-          {t('hero_h1a_pre')}
-          <span className="hw mark">{t('hero_h1a_hl')}</span>
-          {t('hero_h1a_post')}
-          <br />
-          {t('hero_h1b_pre')}
-          <span className="mark">{t('hero_h1b_hl')}</span>
-          {t('hero_h1b_post')}
+        <h1 className="hero-headline">
+          <span className="hero-headline-first">
+            {t('hero_h1a_pre')}
+            <span className="hw mark">{t('hero_h1a_hl')}</span>
+            {t('hero_h1a_post')}
+          </span>
+          <span className="hero-headline-second">
+            {t('hero_h1b_pre')}
+            <span className="mark">{t('hero_h1b_hl')}</span>
+            {t('hero_h1b_post')}
+          </span>
         </h1>
         <p className="sub">{t('hero_sub')}</p>
 
@@ -31,14 +34,19 @@ export default function Hero() {
 
       <div className="hero-visual">
         <Tester />
-        <img
-          className="hero-tappy"
-          src="/assets/mascot-waving.png"
-          alt="펜을 든 태피가 손을 흔들어요"
-          width={488}
-          height={500}
-        />
       </div>
+      <a className="gallery-jump" href="#howto">
+        <img
+          className="gallery-jump-mascot"
+          src="/assets/hero-tappy-icon.webp"
+          alt=""
+          width={320}
+          height={320}
+        />
+        <span className="gallery-jump-label-desktop">{t('how_label')}</span>
+        <span className="gallery-jump-label-mobile">{t('how_title')}</span>
+        <span aria-hidden="true">↓</span>
+      </a>
     </header>
   )
 }
