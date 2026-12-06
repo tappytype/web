@@ -37,7 +37,13 @@ export default function Seo({ path }: SeoProps) {
     downloadUrl: LINKS.appStore,
     sameAs: [LINKS.appStore, LINKS.instagram],
     isAccessibleForFree: true,
-    featureList: ['Handwriting editor', 'AI fill for 2,350 Hangul syllables', 'Font preview', 'TTF export (in-app purchase)'],
+    featureList: [
+      'Handwriting photo import',
+      'AI fill for 2,350 Hangul syllables',
+      'Manual character editor for 11,172 Hangul syllables',
+      'Font preview',
+      'Light, regular, and bold TTF export (in-app purchase)',
+    ],
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     author: {
       '@type': 'Organization',

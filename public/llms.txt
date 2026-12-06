@@ -4,9 +4,9 @@
 
 ## Make a font from handwriting
 
-TappyType is an AI font maker. Start with a photo of Korean handwriting or write 39 starter characters in the app. AI fills 2,350 common Hangul syllables in the writer’s style. Latin letters, numbers, and symbols are written by hand. Font previews are free. A one-time in-app purchase unlocks TTF export and installation for use in apps that support custom fonts.
+TappyType is an AI font maker. Start with a photo of Korean handwriting or write 39 starter characters in the app. AI fills 2,350 common Hangul syllables in the writer’s style. For less common syllables, select the full set of 11,172 Hangul syllables in the character editor and write them by hand. Latin letters, numbers, and symbols are also written by hand. Font previews are free. A one-time in-app purchase unlocks light, regular, and bold TTF export and installation for use in apps that support custom fonts.
 
-태피타입은 iPhone과 iPad에서 손글씨로 한글 폰트 만들기를 지원하는 AI 폰트 메이커입니다. 손글씨 사진을 가져오거나 기본 39글자를 쓰면 AI가 한글 2,350자를 채웁니다. 미리 보기는 무료이며, 한 번 구매하면 TTF 파일 저장과 기기 설치를 이용할 수 있습니다.
+태피타입은 iPhone과 iPad에서 손글씨로 한글 폰트 만들기를 지원하는 AI 폰트 메이커입니다. 손글씨 사진을 가져오거나 기본 39글자를 쓰면 AI가 한글 2,350자를 채웁니다. 직접 쓰는 프로젝트에서는 전체 한글 11,172자를 선택할 수 있습니다. 미리 보기는 무료이며, 한 번 구매하면 가늘게·보통·굵게 세 굵기의 TTF 파일 저장과 기기 설치를 이용할 수 있습니다.
 
 ## Official links
 
