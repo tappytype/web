@@ -39,3 +39,6 @@
 .fontline .f5 {
   font-family: 'Jiin2606151', var(--pen);
 }
+.fontline .jiin {
+  font-family: var(--font-jiin);
+}
