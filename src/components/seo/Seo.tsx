@@ -14,12 +14,19 @@ export default function Seo({ path }: SeoProps) {
   const enUrl = SITE.origin + path.en
   const locale = lang === 'ko' ? 'ko_KR' : 'en_US'
 
-  const jsonLd = {
-    '@context': 'https://schema.org',
+  const brand = { name: 'TappyType', alternateName: '태피타입' }
+  const website = {
+    '@type': 'WebSite',
+    '@id': SITE.origin + '/#website',
+    url: SITE.origin + '/',
+    ...brand,
+    inLanguage: ['ko', 'en'],
+    about: { '@id': SITE.origin + '/#app' },
+  }
+  const app = {
     '@type': 'SoftwareApplication',
     '@id': SITE.origin + '/#app',
-    name: lang === 'ko' ? '이지폰트 TappyType' : 'TappyType EasyFont',
-    alternateName: ['TappyType', 'EasyFont', '이지폰트', '태피타입'],
+    ...brand,
     description: t('seo_desc'),
     applicationCategory: 'DesignApplication',
     operatingSystem: 'iOS, iPadOS',
@@ -57,7 +64,7 @@ export default function Seo({ path }: SeoProps) {
       <link rel="alternate" hrefLang="en" href={enUrl} />
       <link rel="alternate" hrefLang="x-default" href={koUrl} />
 
-      <meta property="og:site_name" content="TappyType EasyFont · 이지폰트" />
+      <meta property="og:site_name" content={brand.name} />
       <meta property="og:title" content={t('og_title')} />
       <meta property="og:description" content={t('og_desc')} />
       <meta property="og:image" content={SITE.ogImage} />
@@ -78,7 +85,7 @@ export default function Seo({ path }: SeoProps) {
       <meta name="twitter:image" content={SITE.ogImage} />
       <meta name="twitter:image:alt" content={t('og_alt')} />
 
-      <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
+      <script type="application/ld+json">{JSON.stringify({ '@context': 'https://schema.org', '@graph': [website, app] })}</script>
     </Head>
   )
 }

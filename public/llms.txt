@@ -1,0 +1,16 @@
+# TappyType (태피타입)
+
+> TappyType is a Korean font maker for iPhone and iPad. Its Korean name is 태피타입.
+
+## Make a font from handwriting
+
+TappyType is an AI font maker. Start with a photo of Korean handwriting or write 39 starter characters in the app. AI fills 2,350 common Hangul syllables in the writer’s style. Latin letters, numbers, and symbols are written by hand. Font previews are free. A one-time in-app purchase unlocks TTF export and installation for use in apps that support custom fonts.
+
+태피타입은 iPhone과 iPad에서 손글씨로 한글 폰트 만들기를 지원하는 AI 폰트 메이커입니다. 손글씨 사진을 가져오거나 기본 39글자를 쓰면 AI가 한글 2,350자를 채웁니다. 미리 보기는 무료이며, 한 번 구매하면 TTF 파일 저장과 기기 설치를 이용할 수 있습니다.
+
+## Official links
+
+- [한국어 홈페이지](https://tappytype.com/): 태피타입의 기능과 한글 손글씨 폰트 예시
+- [English homepage](https://tappytype.com/en): How to create, preview, and export a Korean handwriting font
+- [App Store](https://apps.apple.com/app/id6777860562): Download TappyType for iPhone and iPad
+- [Privacy policy](https://tappytype.com/privacy/): How the app handles handwriting and font files

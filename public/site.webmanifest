@@ -1,6 +1,6 @@
 {
-  "name": "이지폰트 TappyType — 손글씨 폰트 만들기",
-  "short_name": "이지폰트",
+  "name": "태피타입 (TappyType)",
+  "short_name": "태피타입",
   "description": "내 손글씨를 진짜 한글 폰트(.ttf)로. 몇 글자만 쓰면 AI가 나머지를 채워요.",
   "lang": "ko",
   "start_url": "/",
