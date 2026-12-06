@@ -8,6 +8,7 @@ const FONTS: { cls: string; tagKey: TranslationKey }[] = [
   { cls: 'f1', tagKey: 'fg_d1' },
   { cls: 'f3', tagKey: 'fg_d3' },
   { cls: 'f5', tagKey: 'fg_d5' },
+  { cls: 'jiin', tagKey: 'fg_jiin' },
 ]
 
 export default function FontGallery() {

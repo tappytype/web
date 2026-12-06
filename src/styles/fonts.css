@@ -45,3 +45,9 @@
   src: url('/assets/fonts/Jiin2606151.woff2') format('woff2');
   font-display: swap;
 }
+@font-face {
+  font-family: 'JiinRegular';
+  src: url('/assets/fonts/jiin-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}

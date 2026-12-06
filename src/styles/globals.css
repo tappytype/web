@@ -73,7 +73,7 @@ section {
   scroll-margin-top: 72px;
 }
 .sec-label {
-  font-family: var(--pen-me);
+  font-family: var(--font-jiin);
   font-size: 1.5rem;
   color: var(--rose-ink);
   display: block;
@@ -81,7 +81,7 @@ section {
   -webkit-text-stroke: 0.6px currentColor;   /* 손글씨 라벨 faux bold(제목 역할) */
 }
 h2 {
-  font-family: var(--title);
+  font-family: var(--font-jiin);
   font-size: clamp(2.2rem, 4.6vw, 3.3rem);
   font-weight: 400;
   line-height: 1.25;
